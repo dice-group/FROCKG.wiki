@@ -6,4 +6,5 @@ these arguments need to run this sub-application
 * second sub-application accepts the result of the first sub-application (valid combinations of predicates) and generates all queries needed for counting part in copaal for a given predicate (also with domain and range of it)
 `gq [predicate] [domain] [range] [predicate combination files (output of first sub-application)] [pathToSaveResults] [collected_predicates.json]`
 
-* third sub-application 
+* third sub-application runs the generated queries and saves the results. These results can be referenced in COPAAL, and then for the counting part, it uses them.
+`f [FileName] [directory for save results] [endpoint with ?stream= or sparql?query= part] ['C' for cumulative result(both Lite and Complete version), 'CL' just lite version, 'CC' just Complete version , 'I' for individual] [folder for save temp files] [number of line to start] [optional : file to check if the same path in this file has result then run query for the path in provided file , just useable for file not for folder]`
