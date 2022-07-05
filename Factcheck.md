@@ -1,4 +1,4 @@
-For the "Factcheck" after running the "Elastic search", the "Defacto.ini" file should update and attach to docker volume.([see here ](https://github.com/dice-group/FactCheck/tree/master/factcheck-core))
+For the "Factcheck" after running the "Elastic search", the "Defacto.ini" file should update and attach to docker volume.(for updating the ini file [see here ](https://github.com/dice-group/FactCheck/tree/master/factcheck-core) or read blow)
 ```
 FactCheck uses pre-calculated Pointwise Mutual Information of pair of subject, predicate and object of a given input triple and use it as Statistical Evidence feature. For querying these values, FactCheck needs MySQL 5.5 for query support. Set up [MySQL](https://dev.mysql.com/doc/refman/5.5/en/) environment.
 Create MySQL database named dbpedia_metrics and import the file dbpedia_metrics.sql(file can be accessed at https://hobbitdata.informatik.uni-leipzig.de/teaching/FactCheck/dbpedia_metrics.zip).
