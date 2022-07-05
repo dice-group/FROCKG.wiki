@@ -1,12 +1,42 @@
 # Run the image
 
 # The api
-* /api/v1/default
+## /api/v1/default
 with this endpoint you can check if the service running or not , when it is running the response would be 
 `OK!`
-* /api/v1/copaaltest
-* /api/v1/factchecktest
-* /api/v1/checkFact
-* /api/v1/checkFactSimple
-* /api/v1/checkKG
+## /api/v1/copaaltest
+with this endpoint you can check if the coppal instance is running or not , when it is running the response would be 
+`OK!`
+## /api/v1/factchecktest
+with this endpoint you can check if the factcheck instance is running or not , when it is running the response would be 
+`OK!`
+## /api/v1/checkFact
+it is the main endpoint for checking the fact for call it the subject , object and predicate should provide like this
+```
+/api/v1/checkFact?subject=http://dbpedia.org/resource/Albert_Einstein&object=http://dbpedia.org/resource/Germany&predicate=http://dbpedia.org/ontology/birthPlace
+```
+
+the response for this would be something like 
+```
+{
+    "facadeScore": 0.0,
+    "explanation": "we check this fact\nnull null null\nwe could not find any evidence\n",
+    "pathList": null,
+    "graphScore": 0.0,
+    "inputTriple": null,
+    "taskid": null,
+    "filedata": null,
+    "defactoScore": 0.0,
+    "complexProofs": null,
+    "subject": null,
+    "predicate": null,
+    "object": null,
+    "corpusFactCheckIsSucceed": false,
+    "corpusFactCheckErrorMessage": "Error",
+    "graphBaseFactCheckIsSucceed": true,
+    "graphBaseFactCheckErrorMessage": null
+}
+```
+## /api/v1/checkFactSimple
+## /api/v1/checkKG
 this endpoint is not developed yet
