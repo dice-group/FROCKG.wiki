@@ -11,7 +11,7 @@ set the entry [evidence] : WORDNET_DICTIONARY to map to data/wordnet/dict . (Unf
 set the entry [mysql] : PASSWORD to the password for root user you chose during installation.
 set the entries under [elasticserach]
 ```
-for example, see the following docker-compose file 
+for example for replacing the ini file, see the following docker-compose file 
 ```
 version: '3'
 services:
