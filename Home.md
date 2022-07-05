@@ -3,4 +3,4 @@ here you can find out how to configure and run the FROCKG project (subprojects)
 * FROCKG facade 
 * [COPAAL](https://github.com/dice-group/FROCKG/wiki/COPAAL)
 * [COPAAL preprocess part](https://github.com/dice-group/FROCKG/wiki/COPAAL-preprocess)
-* Factcheck
+* [Factcheck](https://github.com/dice-group/FROCKG/wiki/Factcheck)
