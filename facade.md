@@ -1,4 +1,17 @@
 # Run the image
+the easiest way for running the facade is docker compose 
+```
+version: '3'
+services:
+  factcheckservice:
+    image: dicegroup/frockg-service:0.0.1
+    ports:
+      - 8080:8080
+    environment:
+      - port=8080
+      - COPAAL.Server=http://localhost:8082/api/v1
+      - FACTCHECK.Server=http://localhost:8888/api
+```
 
 # The api
 ## /api/v1/default
