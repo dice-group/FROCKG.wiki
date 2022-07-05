@@ -1,5 +1,5 @@
 # Run the image
-the easiest way for running the facade is docker compose 
+the easiest way to run the facade is docker-compose 
 ```
 version: '3'
 services:
@@ -13,23 +13,23 @@ services:
       - FACTCHECK.Server=http://localhost:8888/api
 ```
 
-# The api
+# The API
 ## /api/v1/default
-with this endpoint you can check if the service running or not , when it is running the response would be 
+with this endpoint, you can check if the service is running or not. When it is running, the response would be 
 `OK!`
 ## /api/v1/copaaltest
-with this endpoint you can check if the coppal instance is running or not , when it is running the response would be 
+with this endpoint, you can check if the coppal instance is running or not. When it is running, the response would be 
 `OK!`
 ## /api/v1/factchecktest
-with this endpoint you can check if the factcheck instance is running or not , when it is running the response would be 
+with this endpoint, you can check if the factcheck instance is running or not. When it is running, the response would be 
 `OK!`
 ## /api/v1/checkFact
-it is the main endpoint for checking the fact for call it the subject , object and predicate should provide like this
+it is the main endpoint for checking the fact for call it the subject, object and predicate should provide like this
 ```
 /api/v1/checkFact?subject=http://dbpedia.org/resource/Albert_Einstein&object=http://dbpedia.org/resource/Germany&predicate=http://dbpedia.org/ontology/birthPlace
 ```
 
-the response for this would be something like 
+the response to this would be something like 
 ```
 {
     "facadeScore": 0.0,
@@ -51,5 +51,8 @@ the response for this would be something like
 }
 ```
 ## /api/v1/checkFactSimple
+return the simple version response
+```
+```
 ## /api/v1/checkKG
 this endpoint is not developed yet
