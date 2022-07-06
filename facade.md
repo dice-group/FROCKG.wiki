@@ -32,10 +32,27 @@ it is the main endpoint for checking the fact for call it the subject, object an
 the response to this would be something like 
 ```
 {
-    "facadeScore": 0.0,
-    "explanation": "we check this fact\nnull null null\nwe could not find any evidence\n",
-    "pathList": null,
-    "graphScore": 0.0,
+    "facadeScore": 1.0,
+    "explanation": "we check this fact\nnull null null\nWe found the following evidence in our reference knowledge base:\nEvidence{score=1.0, evidence='^<http://dbpedia.org/ontology/birthPlace>', verbalization='Verbalization is disabled.'}\nEvidence{score=0.9782292324751564, evidence='^<http://dbpedia.org/ontology/birthPlace>/^<http://dbpedia.org/ontology/politicalLeader>/<http://dbpedia.org/ontology/politicalLeader>', verbalization='Verbalization is disabled.'}\nEvidence{score=0.8504005216319052, evidence='^<http://dbpedia.org/ontology/birthPlace>/<http://dbpedia.org/ontology/nearestCity>/^<http://dbpedia.org/ontology/nearestCity>', verbalization='Verbalization is disabled.'}\nWe did not find any evidence in our reference corpus\n",
+    "piecesOfEvidence": [
+        {
+            "score": 1.0,
+            "evidence": "^<http://dbpedia.org/ontology/birthPlace>",
+            "verbalization": "Verbalization is disabled."
+        },
+        {
+            "score": 0.9782292324751564,
+            "evidence": "^<http://dbpedia.org/ontology/birthPlace>/^<http://dbpedia.org/ontology/politicalLeader>/<http://dbpedia.org/ontology/politicalLeader>",
+            "verbalization": "Verbalization is disabled."
+        },
+        {
+            "score": 0.8504005216319052,
+            "evidence": "^<http://dbpedia.org/ontology/birthPlace>/<http://dbpedia.org/ontology/nearestCity>/^<http://dbpedia.org/ontology/nearestCity>",
+            "verbalization": "Verbalization is disabled."
+        }
+    ],
+    "fact": "[http://dbpedia.org/resource/William_G._Gregory, http://dbpedia.org/ontology/birthPlace, http://dbpedia.org/resource/Lockport_(city),_New_York]",
+    "veracityValue": 1.0,
     "inputTriple": null,
     "taskid": null,
     "filedata": null,
