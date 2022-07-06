@@ -68,8 +68,9 @@ the response to this would be something like
 }
 ```
 ## /api/v1/checkFactSimple
-return the simple version response
+return the simple version response (text base)
 ```
+we check this fact [http://dbpedia.org/resource/William_G._Gregory, http://dbpedia.org/ontology/birthPlace, http://dbpedia.org/resource/Lockport_(city),_New_York] we could not find any evidence
 ```
 ## /api/v1/checkKG
 this endpoint is not developed yet
