@@ -21,4 +21,34 @@ services:
       - 8083:8080
     volumes:
       - /home/farshad/test/defacto.ini:/resources/defacto.ini
+      - /home/farshad/repos/FactCheckData:/home/farshad/repos/FactCheckData
+    network_mode: bridge
+  dbmysql:
+    image: mysql/mysql-server:5.5
+    restart: always
+    ports:
+      - '3306:3306'
+    environment:
+       MYSQL_DATABASE: 'dbpedia_metrics'
+       MYSQL_USER: 'myuser'
+       MYSQL_PASSWORD: "my_pass"
+       MYSQL_ROOT_PASSWORD: "my_rootpass"
+       MYSQL_ROOT_HOST: "%"
+    volumes:
+      - "/home/farshad/test/data/mysql:/var/lib/mysql"
+    network_mode: bridge
+
+```
+
+also for sql file , you should make a db in a docker 
+```
+Login to your Docker instance via docker exec -it DOCKER_CONTAINER_ID bin/ash.
+
+Login to MySQL via mysql -u USERNAME -p.
+
+While in MySQL CLI, create a database via create database DB_NAME;.
+
+While in MySQL CLI, use the database you just created via use DB_NAME;.
+
+While in MySQL CLI, import the sql file via source /path/to/file.sql
 ```
