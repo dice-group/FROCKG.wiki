@@ -42,7 +42,7 @@ services:
 
 also for sql file , you should make a db in a docker 
 ```
-Login to your Docker instance via docker exec -it DOCKER_CONTAINER_ID bin/ash.
+Login to your Docker instance via docker exec -it DOCKER_CONTAINER_ID bin/bash.
 
 Login to MySQL via mysql -u USERNAME -p.
 
